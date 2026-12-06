@@ -1,33 +1,72 @@
+import { useEffect, useMemo, useReducer } from 'react'
 import { gameData } from '@/data'
+import { createReducer, initialState } from '@/state/game'
+import { loadSave, recordResult, writeSave } from '@/state/save'
+import { pickTip, scoreStage, stageContext } from '@/state/session'
+import { Kitchen } from './ui/screens/Kitchen'
+import { Result } from './ui/screens/Result'
+import { StageSelect } from './ui/screens/StageSelect'
+import { TitleScreen } from './ui/screens/TitleScreen'
+
+const reducer = createReducer(gameData)
 
 function App() {
-  const unverified = gameData.foods.filter((f) => !f.verified).length + gameData.dri.filter((d) => !d.verified).length
+  const [state, dispatch] = useReducer(reducer, undefined, () => initialState(loadSave()))
+  const stage = gameData.stages.find((s) => s.id === state.stageId)
+  const ctx = useMemo(() => (stage ? stageContext(gameData, stage) : undefined), [stage])
 
-  return (
-    <main className="title-screen">
-      <p className="subtitle">献立経営シミュレーション</p>
-      <h1 className="title">まんぷく食堂</h1>
-      <p className="lead">お客さんに合う、栄養バランスのいい一食を作ろう。</p>
-      <button type="button" className="start-button" disabled title="第5週以降に作ります">
-        はじめる
-      </button>
+  useEffect(() => {
+    writeSave(state.save)
+  }, [state.save])
 
-      {import.meta.env.DEV && (
-        <aside className="dev-panel" aria-label="開発用の情報">
-          <h2>開発用：読み込んだデータ</h2>
-          <ul>
-            <li>食品 {gameData.foods.length} 件</li>
-            <li>料理 {gameData.dishes.length} 件</li>
-            <li>摂取基準 {gameData.dri.length} 件</li>
-            <li>お客さん {gameData.customers.length} 人</li>
-            <li>ステージ {gameData.stages.length} 個</li>
-            <li>豆知識 {gameData.tips.length} 件</li>
-          </ul>
-          {unverified > 0 && <p className="warning">⚠ 原本でまだ確かめていない値が {unverified} 件あります</p>}
-        </aside>
-      )}
-    </main>
-  )
+  // 画面が変わったら上から見せる
+  useEffect(() => {
+    window.scrollTo(0, 0)
+  }, [state.screen])
+
+  if (state.screen === 'stage-select') {
+    return (
+      <StageSelect
+        data={gameData}
+        save={state.save}
+        onStart={(stageId) => dispatch({ type: 'start-stage', stageId })}
+        onBack={() => dispatch({ type: 'go-title' })}
+      />
+    )
+  }
+
+  if (state.screen === 'title' || !ctx) {
+    return <TitleScreen data={gameData} onStart={() => dispatch({ type: 'go-stage-select' })} />
+  }
+
+  if (state.screen === 'result') {
+    const next = [...gameData.stages].sort((a, b) => a.order - b.order).find((s) => s.order > ctx.stage.order)
+    return (
+      <Result
+        data={gameData}
+        ctx={ctx}
+        state={state}
+        onRetry={() => dispatch({ type: 'retry' })}
+        onStageSelect={() => dispatch({ type: 'go-stage-select' })}
+        onNext={next ? () => dispatch({ type: 'start-stage', stageId: next.id }) : undefined}
+      />
+    )
+  }
+
+  const serve = () => {
+    const result = scoreStage(gameData, ctx, state.menus)
+    const tip = result.stars > 0 ? pickTip(gameData.tips, ctx.stage, state.save) : undefined
+    const save = recordResult(
+      state.save,
+      ctx.stage.id,
+      { bestScore: result.total, stars: result.stars },
+      tip?.id,
+      new Date(),
+    )
+    dispatch({ type: 'serve', save, tipId: tip?.id })
+  }
+
+  return <Kitchen data={gameData} ctx={ctx} state={state} dispatch={dispatch} onServe={serve} />
 }
 
 export default App

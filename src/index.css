@@ -91,3 +91,817 @@ body {
   margin: 0.5rem 0 0;
   color: #a33a00;
 }
+
+/* ---------- 共通 ---------- */
+:root {
+  --color-surface: #fff;
+  --color-border: #e8d9c4;
+  --color-ok: #2f7d32;
+  --color-low: #b25e00;
+  --color-high: #c62828;
+  --radius: 12px;
+  --cat-staple: #f2c14e;
+  --cat-main: #e0702b;
+  --cat-side: #5aa469;
+  --cat-soup: #4f8fc0;
+  --cat-extra: #a77dc2;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+}
+
+h1,
+h2 {
+  line-height: 1.3;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+:focus-visible {
+  outline: 3px solid #2b6cb0;
+  outline-offset: 2px;
+}
+
+.credit {
+  max-width: 36rem;
+  margin: 1.5rem 0 0;
+  font-size: 0.75rem;
+  color: var(--color-muted);
+}
+
+.screen-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.screen-header h1 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.back-button,
+.secondary-button,
+.tab,
+.detail-button {
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  border-radius: 999px;
+  padding: 0.35rem 0.9rem;
+  cursor: pointer;
+}
+
+.back-button:hover,
+.secondary-button:hover,
+.tab:hover,
+.detail-button:hover {
+  border-color: var(--color-accent);
+}
+
+.tab.active {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+  color: #fff;
+  font-weight: bold;
+}
+
+.stars {
+  color: #d99a00;
+  letter-spacing: 0.05em;
+}
+
+.stars .star:not(.on) {
+  color: #c9b9a6;
+}
+
+.stars-large {
+  font-size: 2.5rem;
+}
+
+/* ---------- ステージ選択 ---------- */
+.stage-select {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.stage-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.stage-button {
+  width: 100%;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.1rem 0.75rem;
+  text-align: left;
+  padding: 0.75rem 1rem;
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  cursor: pointer;
+}
+
+.stage-button:hover:not(:disabled) {
+  border-color: var(--color-accent);
+}
+
+.stage-button:disabled {
+  cursor: not-allowed;
+  background: #f4ede3;
+  color: var(--color-muted);
+}
+
+.stage-order {
+  grid-row: span 3;
+  align-self: center;
+  font-weight: bold;
+  color: var(--color-accent);
+}
+
+.stage-title {
+  font-weight: bold;
+}
+
+.stage-customers,
+.stage-record {
+  font-size: 0.875rem;
+  color: var(--color-muted);
+}
+
+/* ---------- 献立作り ---------- */
+.kitchen {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0.75rem;
+}
+
+.customer-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.kitchen-grid {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-areas:
+    'customer'
+    'tray'
+    'dishes'
+    'nutrients';
+}
+
+.area-customer {
+  grid-area: customer;
+}
+.area-tray {
+  grid-area: tray;
+}
+.area-nutrients {
+  grid-area: nutrients;
+}
+.area-dishes {
+  grid-area: dishes;
+  min-width: 0;
+}
+
+/* スマホ：左の列の中身もグリッドに並べ、料理の一覧をトレーのすぐ下に出す */
+.kitchen-side {
+  display: contents;
+}
+
+/* パソコン：左の列（お客さん・トレー・栄養）は画面に固定し、列の中だけスクロールする */
+@media (min-width: 900px) {
+  .kitchen-grid {
+    grid-template-columns: minmax(300px, 360px) 1fr;
+    grid-template-areas: 'side dishes';
+    align-items: start;
+  }
+
+  .kitchen-side {
+    grid-area: side;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    position: sticky;
+    top: 0.5rem;
+    max-height: calc(100vh - 1rem);
+    overflow-y: auto;
+    padding-right: 0.25rem;
+    scrollbar-width: thin;
+  }
+
+  .dish-grid {
+    grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+  }
+}
+
+.customer-card,
+.menu-tray,
+.live-nutrients,
+.dish-list,
+.hints,
+.result-customer,
+.tip-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 0.75rem 1rem;
+}
+
+.customer-head {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.customer-avatar {
+  flex: none;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #fff;
+  background: var(--color-accent);
+}
+
+.customer-name {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.customer-meta {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--color-muted);
+}
+
+.customer-greeting {
+  margin: 0.5rem 0;
+  padding: 0.35rem 0.75rem;
+  background: #fff3e0;
+  border-radius: var(--radius);
+}
+
+.customer-facts {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.1rem 0.75rem;
+  margin: 0;
+  font-size: 0.8rem;
+}
+
+.customer-facts dt {
+  color: var(--color-muted);
+}
+
+.customer-facts dd {
+  margin: 0;
+}
+
+.customer-facts .allergy {
+  color: var(--color-high);
+  font-weight: bold;
+}
+
+.menu-tray {
+  border-width: 2px;
+  transition:
+    border-color 0.15s,
+    background 0.15s;
+}
+
+.menu-tray.over {
+  border-color: var(--color-accent);
+  border-style: dashed;
+  background: #fff3e0;
+}
+
+.tray-title,
+.live-nutrients h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+}
+
+.tray-slots {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.tray-slot {
+  display: grid;
+  grid-template-columns: 3.5rem 1fr auto auto;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2.5rem;
+  padding: 0.25rem 0.5rem;
+  border: 1px dashed var(--color-border);
+  border-radius: 8px;
+  border-left: 6px solid var(--cat-color, var(--color-border));
+}
+
+.tray-slot.filled {
+  border-style: solid;
+  background: #fffaf3;
+}
+
+.slot-label {
+  font-size: 0.75rem;
+  font-weight: bold;
+}
+
+.slot-empty {
+  color: var(--color-muted);
+  font-size: 0.8rem;
+}
+
+.slot-price {
+  font-size: 0.8rem;
+  color: var(--color-muted);
+}
+
+.remove-button {
+  border: none;
+  background: #f4ede3;
+  border-radius: 50%;
+  width: 1.75rem;
+  height: 1.75rem;
+  cursor: pointer;
+}
+
+.remove-button:hover {
+  background: #f8d7c4;
+}
+
+.tray-price {
+  margin: 0.5rem 0 0;
+  text-align: right;
+  font-weight: bold;
+}
+
+.tray-price.over-budget {
+  color: var(--color-high);
+}
+
+.notice {
+  min-height: 1.5rem;
+  margin: 0.25rem 0;
+  color: var(--color-low);
+  font-size: 0.875rem;
+}
+
+.serve-bar {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.serve-button {
+  font-size: 1.15rem;
+  font-weight: bold;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 999px;
+  color: #fff;
+  background: var(--color-accent);
+  cursor: pointer;
+}
+
+.serve-button:hover:not(:disabled) {
+  background: var(--color-accent-dark);
+}
+
+.serve-button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.serve-hint {
+  margin: 0;
+  font-size: 0.8rem;
+  text-align: center;
+  color: var(--color-muted);
+}
+
+.hints {
+  margin-top: 0.75rem;
+}
+
+.hints summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.category-staple {
+  --cat-color: var(--cat-staple);
+}
+.category-main {
+  --cat-color: var(--cat-main);
+}
+.category-side {
+  --cat-color: var(--cat-side);
+}
+.category-soup {
+  --cat-color: var(--cat-soup);
+}
+.category-extra {
+  --cat-color: var(--cat-extra);
+}
+
+.category-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.hint-text {
+  margin: 0.5rem 0;
+  font-size: 0.8rem;
+  color: var(--color-muted);
+}
+
+.dish-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 0.6rem;
+}
+
+.dish-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding: 0.6rem;
+  border: 1px solid var(--color-border);
+  border-top: 6px solid var(--cat-color);
+  border-radius: 10px;
+  background: #fffdf9;
+}
+
+.dish-card.dragging {
+  opacity: 0.4;
+}
+
+.dish-card.disabled .dish-main {
+  opacity: 0.6;
+}
+
+.dish-main {
+  display: grid;
+  gap: 0.1rem;
+  cursor: grab;
+  touch-action: manipulation;
+  user-select: none;
+}
+
+.dish-card.disabled .dish-main {
+  cursor: default;
+}
+
+.dish-category {
+  font-size: 0.7rem;
+  font-weight: bold;
+  color: var(--color-muted);
+}
+
+.dish-name {
+  font-weight: bold;
+}
+
+.dish-price {
+  font-size: 0.85rem;
+}
+
+.dish-actions {
+  display: flex;
+  gap: 0.35rem;
+  flex-wrap: wrap;
+}
+
+.add-button {
+  flex: 1;
+  border: none;
+  border-radius: 999px;
+  padding: 0.35rem 0.6rem;
+  background: var(--cat-color);
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  text-shadow: 0 1px 1px rgb(0 0 0 / 25%);
+}
+
+.add-button,
+.detail-button {
+  white-space: nowrap;
+}
+
+.add-button:disabled {
+  background: #ddd2c3;
+  color: var(--color-text);
+  text-shadow: none;
+  cursor: not-allowed;
+  font-weight: normal;
+  font-size: 0.8rem;
+}
+
+.detail-button {
+  font-size: 0.8rem;
+  padding: 0.3rem 0.6rem;
+}
+
+.dish-details {
+  font-size: 0.8rem;
+  border-top: 1px dashed var(--color-border);
+  padding-top: 0.35rem;
+}
+
+.dish-details p {
+  margin: 0 0 0.25rem;
+}
+
+.drag-preview {
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  background: var(--color-accent);
+  color: #fff;
+  font-weight: bold;
+  box-shadow: 0 6px 16px rgb(0 0 0 / 20%);
+  cursor: grabbing;
+  width: max-content;
+}
+
+/* ---------- レーダーチャート ---------- */
+.radar {
+  margin: 0;
+}
+
+.radar svg {
+  display: block;
+  width: 100%;
+  max-width: 340px;
+  margin: 0 auto;
+  overflow: visible;
+}
+
+.radar-grid {
+  fill: none;
+  stroke: #eadfcf;
+}
+
+.radar-target {
+  fill: rgb(90 164 105 / 8%);
+  stroke: var(--color-ok);
+  stroke-width: 2.5;
+}
+
+.radar-axis {
+  stroke: #eadfcf;
+}
+
+.radar-shape {
+  fill: rgb(224 112 43 / 25%);
+  stroke: var(--color-accent);
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+
+.radar-dot {
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.radar-label {
+  font-size: 12px;
+  fill: var(--color-text);
+}
+
+.radar-dot.status-ok {
+  fill: var(--color-ok);
+}
+.radar-dot.status-low {
+  fill: var(--color-low);
+}
+.radar-dot.status-high {
+  fill: var(--color-high);
+}
+
+.radar-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.25rem 0.75rem;
+  font-size: 0.75rem;
+  margin: 0.25rem 0 0.5rem;
+}
+
+.radar-legend .status-ok,
+.nutrient-table .status-ok td:last-child {
+  color: var(--color-ok);
+}
+.radar-legend .status-low,
+.nutrient-table .status-low td:last-child {
+  color: var(--color-low);
+}
+.radar-legend .status-high,
+.nutrient-table .status-high td:last-child {
+  color: var(--color-high);
+}
+
+.nutrient-details summary {
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.nutrient-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8rem;
+}
+
+.nutrient-table th,
+.nutrient-table td {
+  padding: 0.2rem 0.3rem;
+  border-bottom: 1px solid #f1e7da;
+  text-align: left;
+}
+
+.nutrient-table td:nth-child(2),
+.nutrient-table td:nth-child(3) {
+  text-align: right;
+  white-space: nowrap;
+}
+
+/* ---------- 結果 ---------- */
+.result {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 1rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.result-header {
+  text-align: center;
+}
+
+.result-stage {
+  margin: 0;
+  color: var(--color-muted);
+}
+
+.result-title {
+  margin: 0.25rem 0;
+  color: var(--color-accent);
+}
+
+.result-title.failed {
+  color: var(--color-high);
+}
+
+.result-total {
+  margin: 0;
+}
+
+.total-number {
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+.result-rule {
+  margin: 0;
+  font-size: 0.75rem;
+  color: var(--color-muted);
+}
+
+.result-customer h2 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.served-menu {
+  margin: 0.25rem 0 0.75rem;
+  color: var(--color-muted);
+  font-size: 0.875rem;
+}
+
+.breakdown {
+  margin: 0;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.breakdown-row {
+  display: grid;
+  grid-template-columns: 5rem 1fr;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.breakdown-row dt {
+  font-size: 0.875rem;
+}
+
+.breakdown-row dd {
+  margin: 0;
+  display: grid;
+  grid-template-columns: 1fr 5.5rem;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.bar {
+  height: 0.75rem;
+  border-radius: 999px;
+  background: #f1e7da;
+  overflow: hidden;
+}
+
+.bar-fill {
+  display: block;
+  height: 100%;
+  background: var(--color-accent);
+}
+
+.bar-value {
+  font-size: 0.8rem;
+  text-align: right;
+}
+
+.feedback {
+  margin: 0.75rem 0 0;
+  padding-left: 1.25rem;
+}
+
+.feedback .suggestion {
+  color: var(--color-ok);
+  font-weight: bold;
+}
+
+.allergy-alert {
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  background: #fdecea;
+  color: #8e1b1b;
+}
+
+.allergy-alert p {
+  margin: 0.25rem 0;
+}
+
+.result-nutrients {
+  margin-top: 0.75rem;
+}
+
+.result-nutrients summary {
+  cursor: pointer;
+}
+
+.tip-card {
+  border: 2px solid #d99a00;
+  background: #fffbea;
+}
+
+.tip-card h2 {
+  margin: 0 0 0.25rem;
+  font-size: 1rem;
+}
+
+.tip-card p {
+  margin: 0;
+}
+
+.result-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.result-actions .start-button {
+  font-size: 1rem;
+  padding: 0.5rem 2rem;
+}
