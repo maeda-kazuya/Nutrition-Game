@@ -74,6 +74,9 @@ export type Food = {
   id: string
   /** 日本食品標準成分表の食品番号（5けた） */
   mextCode: string
+  /** 成分表での食品名（そのまま） */
+  mextName: string
+  /** ゲームで表示する名前 */
   name: string
   foodGroup: FoodGroup | null
   /** 可食部100gあたりの値 */
@@ -138,6 +141,8 @@ export type DriEntry = {
   condition?: Condition
   /** 1日あたりの目標。評価しない栄養素は書かない */
   daily: Partial<Record<NutrientKey, NutrientTarget>>
+  /** 出典（報告書の表の名前など） */
+  source: string
   verified: boolean
 }
 
@@ -150,6 +155,7 @@ export type Customer = {
   condition?: Condition
   driId: string
   allergens: Allergen[]
+  /** 好き嫌いの判定に使うタグ（Dish.tags と同じ語） */
   likes: string[]
   dislikes: string[]
   /** 来店したときのセリフ */

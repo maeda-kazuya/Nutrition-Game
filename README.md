@@ -4,7 +4,7 @@
 お客さんに合う一食分の献立を作り、栄養バランス・満足度・コストで評価されます。
 家庭科の授業や自習の補助教材として、Webブラウザで遊べます。
 
-> **注意**：今の `src/data/` の成分値と摂取基準の値は、形を確かめるための仮の値です（`verified: false`）。原本との照合は第3週に行います。くわしくは [docs/data-sources.md](docs/data-sources.md)。
+> 成分値は文部科学省「日本食品標準成分表（八訂）増補2023年」、摂取基準は厚生労働省「日本人の食事摂取基準（2025年版）」をもとにしています。くわしくは [docs/data-sources.md](docs/data-sources.md)。
 
 ## 始め方
 
@@ -39,15 +39,16 @@ src/
   domain/             React を使わないロジック（型、栄養の計算）
   data/               ゲームデータ（JSON）と、そのスキーマ（zod）・検証
   App.tsx             画面（今はタイトル画面だけ）
-scripts/              データ検証スクリプト
+data-src/             食品の一覧（成分値を取り出す前の元データ）
+scripts/              データ検証、成分表から foods.json を作るスクリプト
 tests/unit/           単体テスト
 ```
 
 ## データの直し方
 
-1. `src/data/` の JSON を直す（食品は `foods.json`、料理は `dishes.json` など）
+1. `src/data/` の JSON を直す（料理は `dishes.json`、お客さんは `customers.json` など）
+   - 食品を足すときは `data-src/food-catalog.json` に書いて、`scripts/import_mext_foods.py` で `foods.json` を作り直す（[docs/data-sources.md](docs/data-sources.md)）
 2. `npm run validate:data` を実行して、エラーがないことを確かめる
-3. 成分値を原本で確かめたら、その食品の `verified` を `true` にする
 
 項目の意味は `src/domain/types.ts` に書いてあります。
 

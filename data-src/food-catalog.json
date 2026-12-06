@@ -1,0 +1,400 @@
+{
+  "_comment": "ゲームで使う食品の一覧。成分値は scripts/import_mext_foods.py が成分表のExcelから入れる。foodGroup・allergens・pricePer100g はゲーム用に決めた値（docs/data-sources.md）",
+  "foods": [
+    { "id": "rice-cooked", "mextCode": "01088", "name": "ごはん", "foodGroup": 5, "allergens": [], "pricePer100g": 60 },
+    {
+      "id": "brown-rice-cooked",
+      "mextCode": "01085",
+      "name": "玄米ごはん",
+      "foodGroup": 5,
+      "allergens": [],
+      "pricePer100g": 80
+    },
+    {
+      "id": "bread-white",
+      "mextCode": "01026",
+      "name": "食パン",
+      "foodGroup": 5,
+      "allergens": ["wheat", "milk"],
+      "pricePer100g": 90
+    },
+    {
+      "id": "bread-roll",
+      "mextCode": "01034",
+      "name": "ロールパン",
+      "foodGroup": 5,
+      "allergens": ["wheat", "milk", "egg"],
+      "pricePer100g": 150
+    },
+    {
+      "id": "udon-boiled",
+      "mextCode": "01039",
+      "name": "うどん（ゆで）",
+      "foodGroup": 5,
+      "allergens": ["wheat"],
+      "pricePer100g": 70
+    },
+    {
+      "id": "soba-boiled",
+      "mextCode": "01128",
+      "name": "そば（ゆで）",
+      "foodGroup": 5,
+      "allergens": ["buckwheat", "wheat"],
+      "pricePer100g": 90
+    },
+    {
+      "id": "spaghetti-boiled",
+      "mextCode": "01064",
+      "name": "スパゲッティ（ゆで）",
+      "foodGroup": 5,
+      "allergens": ["wheat"],
+      "pricePer100g": 60
+    },
+    {
+      "id": "flour",
+      "mextCode": "01015",
+      "name": "小麦粉（薄力粉）",
+      "foodGroup": 5,
+      "allergens": ["wheat"],
+      "pricePer100g": 50
+    },
+    {
+      "id": "panko",
+      "mextCode": "01079",
+      "name": "パン粉",
+      "foodGroup": 5,
+      "allergens": ["wheat"],
+      "pricePer100g": 100
+    },
+    { "id": "potato", "mextCode": "02017", "name": "じゃがいも", "foodGroup": 5, "allergens": [], "pricePer100g": 60 },
+    {
+      "id": "sweet-potato",
+      "mextCode": "02006",
+      "name": "さつまいも",
+      "foodGroup": 5,
+      "allergens": [],
+      "pricePer100g": 80
+    },
+    {
+      "id": "potato-starch",
+      "mextCode": "02034",
+      "name": "かたくり粉",
+      "foodGroup": 5,
+      "allergens": [],
+      "pricePer100g": 80
+    },
+    {
+      "id": "sugar",
+      "mextCode": "03003",
+      "name": "砂糖（上白糖）",
+      "foodGroup": 5,
+      "allergens": [],
+      "pricePer100g": 60
+    },
+
+    {
+      "id": "chicken-breast",
+      "mextCode": "11220",
+      "name": "鶏むね肉（皮なし）",
+      "foodGroup": 1,
+      "allergens": [],
+      "pricePer100g": 180
+    },
+    {
+      "id": "chicken-thigh",
+      "mextCode": "11221",
+      "name": "鶏もも肉（皮つき）",
+      "foodGroup": 1,
+      "allergens": [],
+      "pricePer100g": 250
+    },
+    {
+      "id": "chicken-liver",
+      "mextCode": "11232",
+      "name": "鶏レバー",
+      "foodGroup": 1,
+      "allergens": [],
+      "pricePer100g": 160
+    },
+    {
+      "id": "ground-chicken",
+      "mextCode": "11230",
+      "name": "鶏ひき肉",
+      "foodGroup": 1,
+      "allergens": [],
+      "pricePer100g": 200
+    },
+    {
+      "id": "pork-loin",
+      "mextCode": "11123",
+      "name": "豚ロース肉",
+      "foodGroup": 1,
+      "allergens": [],
+      "pricePer100g": 400
+    },
+    {
+      "id": "pork-belly",
+      "mextCode": "11129",
+      "name": "豚ばら肉",
+      "foodGroup": 1,
+      "allergens": [],
+      "pricePer100g": 400
+    },
+    {
+      "id": "ground-pork",
+      "mextCode": "11163",
+      "name": "豚ひき肉",
+      "foodGroup": 1,
+      "allergens": [],
+      "pricePer100g": 280
+    },
+    {
+      "id": "beef-thigh",
+      "mextCode": "11048",
+      "name": "牛もも肉",
+      "foodGroup": 1,
+      "allergens": [],
+      "pricePer100g": 600
+    },
+    {
+      "id": "ground-beef",
+      "mextCode": "11089",
+      "name": "牛ひき肉",
+      "foodGroup": 1,
+      "allergens": [],
+      "pricePer100g": 400
+    },
+    {
+      "id": "salmon",
+      "mextCode": "10134",
+      "name": "さけ（しろさけ）",
+      "foodGroup": 1,
+      "allergens": [],
+      "pricePer100g": 500
+    },
+    {
+      "id": "mackerel",
+      "mextCode": "10154",
+      "name": "さば（まさば）",
+      "foodGroup": 1,
+      "allergens": [],
+      "pricePer100g": 400
+    },
+    {
+      "id": "horse-mackerel",
+      "mextCode": "10003",
+      "name": "あじ（まあじ）",
+      "foodGroup": 1,
+      "allergens": [],
+      "pricePer100g": 400
+    },
+    { "id": "saury", "mextCode": "10173", "name": "さんま", "foodGroup": 1, "allergens": [], "pricePer100g": 300 },
+    {
+      "id": "shrimp",
+      "mextCode": "10415",
+      "name": "えび（バナメイえび）",
+      "foodGroup": 1,
+      "allergens": ["shrimp"],
+      "pricePer100g": 600
+    },
+    { "id": "clam", "mextCode": "10281", "name": "あさり", "foodGroup": 1, "allergens": [], "pricePer100g": 500 },
+    { "id": "egg", "mextCode": "12004", "name": "鶏卵", "foodGroup": 1, "allergens": ["egg"], "pricePer100g": 100 },
+    { "id": "tofu-firm", "mextCode": "04032", "name": "木綿豆腐", "foodGroup": 1, "allergens": [], "pricePer100g": 70 },
+    {
+      "id": "tofu-silken",
+      "mextCode": "04033",
+      "name": "絹ごし豆腐",
+      "foodGroup": 1,
+      "allergens": [],
+      "pricePer100g": 70
+    },
+    { "id": "natto", "mextCode": "04046", "name": "納豆", "foodGroup": 1, "allergens": [], "pricePer100g": 120 },
+    { "id": "aburaage", "mextCode": "04040", "name": "油揚げ", "foodGroup": 1, "allergens": [], "pricePer100g": 200 },
+
+    { "id": "milk", "mextCode": "13003", "name": "牛乳", "foodGroup": 2, "allergens": ["milk"], "pricePer100g": 50 },
+    {
+      "id": "yogurt",
+      "mextCode": "13025",
+      "name": "ヨーグルト（無糖）",
+      "foodGroup": 2,
+      "allergens": ["milk"],
+      "pricePer100g": 100
+    },
+    {
+      "id": "cheese",
+      "mextCode": "13040",
+      "name": "プロセスチーズ",
+      "foodGroup": 2,
+      "allergens": ["milk"],
+      "pricePer100g": 400
+    },
+    {
+      "id": "shirasu",
+      "mextCode": "10055",
+      "name": "しらす干し",
+      "foodGroup": 2,
+      "allergens": [],
+      "pricePer100g": 600
+    },
+    {
+      "id": "wakame-dried",
+      "mextCode": "09044",
+      "name": "カットわかめ（乾）",
+      "foodGroup": 2,
+      "allergens": [],
+      "pricePer100g": 1500
+    },
+    {
+      "id": "hijiki-dried",
+      "mextCode": "09050",
+      "name": "ほしひじき（乾）",
+      "foodGroup": 2,
+      "allergens": [],
+      "pricePer100g": 1500
+    },
+    { "id": "nori", "mextCode": "09004", "name": "焼きのり", "foodGroup": 2, "allergens": [], "pricePer100g": 2500 },
+
+    {
+      "id": "spinach-boiled",
+      "mextCode": "06268",
+      "name": "ほうれんそう（ゆで）",
+      "foodGroup": 3,
+      "allergens": [],
+      "pricePer100g": 160
+    },
+    {
+      "id": "komatsuna-boiled",
+      "mextCode": "06087",
+      "name": "こまつな（ゆで）",
+      "foodGroup": 3,
+      "allergens": [],
+      "pricePer100g": 140
+    },
+    { "id": "carrot", "mextCode": "06214", "name": "にんじん", "foodGroup": 3, "allergens": [], "pricePer100g": 70 },
+    {
+      "id": "broccoli-boiled",
+      "mextCode": "06264",
+      "name": "ブロッコリー（ゆで）",
+      "foodGroup": 3,
+      "allergens": [],
+      "pricePer100g": 160
+    },
+    { "id": "pumpkin", "mextCode": "06048", "name": "かぼちゃ", "foodGroup": 3, "allergens": [], "pricePer100g": 90 },
+    { "id": "tomato", "mextCode": "06182", "name": "トマト", "foodGroup": 3, "allergens": [], "pricePer100g": 150 },
+    {
+      "id": "green-pepper",
+      "mextCode": "06245",
+      "name": "ピーマン",
+      "foodGroup": 3,
+      "allergens": [],
+      "pricePer100g": 160
+    },
+
+    { "id": "cabbage", "mextCode": "06061", "name": "キャベツ", "foodGroup": 4, "allergens": [], "pricePer100g": 50 },
+    { "id": "onion", "mextCode": "06153", "name": "たまねぎ", "foodGroup": 4, "allergens": [], "pricePer100g": 50 },
+    {
+      "id": "bean-sprouts",
+      "mextCode": "06291",
+      "name": "もやし",
+      "foodGroup": 4,
+      "allergens": [],
+      "pricePer100g": 30
+    },
+    { "id": "cucumber", "mextCode": "06065", "name": "きゅうり", "foodGroup": 4, "allergens": [], "pricePer100g": 100 },
+    { "id": "daikon", "mextCode": "06134", "name": "だいこん", "foodGroup": 4, "allergens": [], "pricePer100g": 40 },
+    { "id": "burdock", "mextCode": "06084", "name": "ごぼう", "foodGroup": 4, "allergens": [], "pricePer100g": 120 },
+    { "id": "green-onion", "mextCode": "06226", "name": "ねぎ", "foodGroup": 4, "allergens": [], "pricePer100g": 120 },
+    { "id": "shiitake", "mextCode": "08039", "name": "しいたけ", "foodGroup": 4, "allergens": [], "pricePer100g": 250 },
+    { "id": "banana", "mextCode": "07107", "name": "バナナ", "foodGroup": 4, "allergens": [], "pricePer100g": 80 },
+    { "id": "apple", "mextCode": "07148", "name": "りんご", "foodGroup": 4, "allergens": [], "pricePer100g": 120 },
+    { "id": "mandarin", "mextCode": "07027", "name": "みかん", "foodGroup": 4, "allergens": [], "pricePer100g": 120 },
+    { "id": "strawberry", "mextCode": "07012", "name": "いちご", "foodGroup": 4, "allergens": [], "pricePer100g": 300 },
+    {
+      "id": "kiwi",
+      "mextCode": "07054",
+      "name": "キウイフルーツ",
+      "foodGroup": 4,
+      "allergens": [],
+      "pricePer100g": 200
+    },
+
+    {
+      "id": "vegetable-oil",
+      "mextCode": "14006",
+      "name": "サラダ油（調合油）",
+      "foodGroup": 6,
+      "allergens": [],
+      "pricePer100g": 80
+    },
+    { "id": "sesame-oil", "mextCode": "14002", "name": "ごま油", "foodGroup": 6, "allergens": [], "pricePer100g": 200 },
+    {
+      "id": "butter",
+      "mextCode": "14017",
+      "name": "バター",
+      "foodGroup": 6,
+      "allergens": ["milk"],
+      "pricePer100g": 400
+    },
+    {
+      "id": "mayonnaise",
+      "mextCode": "17042",
+      "name": "マヨネーズ",
+      "foodGroup": 6,
+      "allergens": ["egg"],
+      "pricePer100g": 150
+    },
+    { "id": "sesame", "mextCode": "05018", "name": "いりごま", "foodGroup": 6, "allergens": [], "pricePer100g": 400 },
+
+    {
+      "id": "soy-sauce",
+      "mextCode": "17007",
+      "name": "しょうゆ",
+      "foodGroup": null,
+      "allergens": ["wheat"],
+      "pricePer100g": 80
+    },
+    { "id": "miso", "mextCode": "17045", "name": "みそ", "foodGroup": null, "allergens": [], "pricePer100g": 100 },
+    {
+      "id": "miso-low-salt",
+      "mextCode": "17119",
+      "name": "減塩みそ",
+      "foodGroup": null,
+      "allergens": [],
+      "pricePer100g": 150
+    },
+    { "id": "salt", "mextCode": "17012", "name": "食塩", "foodGroup": null, "allergens": [], "pricePer100g": 50 },
+    {
+      "id": "vinegar",
+      "mextCode": "17015",
+      "name": "酢（穀物酢）",
+      "foodGroup": null,
+      "allergens": [],
+      "pricePer100g": 60
+    },
+    { "id": "mirin", "mextCode": "16025", "name": "みりん", "foodGroup": null, "allergens": [], "pricePer100g": 100 },
+    {
+      "id": "dashi",
+      "mextCode": "17021",
+      "name": "だし（かつお・昆布）",
+      "foodGroup": null,
+      "allergens": [],
+      "pricePer100g": 20
+    },
+    {
+      "id": "ketchup",
+      "mextCode": "17036",
+      "name": "トマトケチャップ",
+      "foodGroup": null,
+      "allergens": [],
+      "pricePer100g": 100
+    },
+    {
+      "id": "worcester-sauce",
+      "mextCode": "17001",
+      "name": "ウスターソース",
+      "foodGroup": null,
+      "allergens": [],
+      "pricePer100g": 100
+    }
+  ]
+}

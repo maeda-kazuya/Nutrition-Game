@@ -1,5 +1,147 @@
 [
   {
+    "id": "f8-9-pal2",
+    "label": "女性 8〜9歳 身体活動レベル ふつう",
+    "ageMin": 8,
+    "ageMax": 9,
+    "sex": "female",
+    "activityLevel": 2,
+    "daily": {
+      "energy": {
+        "kind": "energy",
+        "value": 1700
+      },
+      "protein": {
+        "kind": "energyRatio",
+        "minPct": 13,
+        "maxPct": 20
+      },
+      "fat": {
+        "kind": "energyRatio",
+        "minPct": 20,
+        "maxPct": 30
+      },
+      "carbohydrate": {
+        "kind": "energyRatio",
+        "minPct": 50,
+        "maxPct": 65
+      },
+      "fiber": {
+        "kind": "atLeast",
+        "value": 11,
+        "basis": "DG"
+      },
+      "calcium": {
+        "kind": "atLeast",
+        "value": 750,
+        "basis": "RDA"
+      },
+      "iron": {
+        "kind": "atLeast",
+        "value": 8.0,
+        "basis": "RDA"
+      },
+      "vitaminA": {
+        "kind": "atLeast",
+        "value": 500,
+        "basis": "RDA"
+      },
+      "vitaminB1": {
+        "kind": "atLeast",
+        "value": 0.7,
+        "basis": "RDA"
+      },
+      "vitaminC": {
+        "kind": "atLeast",
+        "value": 60,
+        "basis": "RDA"
+      },
+      "folate": {
+        "kind": "atLeast",
+        "value": 150,
+        "basis": "RDA"
+      },
+      "salt": {
+        "kind": "atMost",
+        "value": 5.0,
+        "basis": "DG"
+      }
+    },
+    "source": "厚生労働省「日本人の食事摂取基準（2025年版）」策定検討会報告書 表10・表11（小児 8〜9歳 再掲）",
+    "verified": true
+  },
+  {
+    "id": "m10-11-pal2",
+    "label": "男性 10〜11歳 身体活動レベル ふつう",
+    "ageMin": 10,
+    "ageMax": 11,
+    "sex": "male",
+    "activityLevel": 2,
+    "daily": {
+      "energy": {
+        "kind": "energy",
+        "value": 2250
+      },
+      "protein": {
+        "kind": "energyRatio",
+        "minPct": 13,
+        "maxPct": 20
+      },
+      "fat": {
+        "kind": "energyRatio",
+        "minPct": 20,
+        "maxPct": 30
+      },
+      "carbohydrate": {
+        "kind": "energyRatio",
+        "minPct": 50,
+        "maxPct": 65
+      },
+      "fiber": {
+        "kind": "atLeast",
+        "value": 13,
+        "basis": "DG"
+      },
+      "calcium": {
+        "kind": "atLeast",
+        "value": 700,
+        "basis": "RDA"
+      },
+      "iron": {
+        "kind": "atLeast",
+        "value": 9.5,
+        "basis": "RDA"
+      },
+      "vitaminA": {
+        "kind": "atLeast",
+        "value": 600,
+        "basis": "RDA"
+      },
+      "vitaminB1": {
+        "kind": "atLeast",
+        "value": 0.9,
+        "basis": "RDA"
+      },
+      "vitaminC": {
+        "kind": "atLeast",
+        "value": 70,
+        "basis": "RDA"
+      },
+      "folate": {
+        "kind": "atLeast",
+        "value": 180,
+        "basis": "RDA"
+      },
+      "salt": {
+        "kind": "atMost",
+        "value": 6.0,
+        "basis": "DG"
+      }
+    },
+    "source": "厚生労働省「日本人の食事摂取基準（2025年版）」策定検討会報告書 表12・表13（小児 10〜11歳 再掲）",
+    "verified": true
+  },
+  {
     "id": "m15-17-pal2",
     "label": "男性 15〜17歳 身体活動レベル ふつう",
     "ageMin": 15,
@@ -9,7 +151,7 @@
     "daily": {
       "energy": {
         "kind": "energy",
-        "value": 2800
+        "value": 2850
       },
       "protein": {
         "kind": "energyRatio",
@@ -38,7 +180,7 @@
       },
       "iron": {
         "kind": "atLeast",
-        "value": 10.0,
+        "value": 9.0,
         "basis": "RDA"
       },
       "vitaminA": {
@@ -48,7 +190,7 @@
       },
       "vitaminB1": {
         "kind": "atLeast",
-        "value": 1.5,
+        "value": 1.2,
         "basis": "RDA"
       },
       "vitaminC": {
@@ -67,7 +209,8 @@
         "basis": "DG"
       }
     },
-    "verified": false
+    "source": "厚生労働省「日本人の食事摂取基準（2025年版）」策定検討会報告書 表16・表17（小児 15〜17歳 再掲）",
+    "verified": true
   },
   {
     "id": "m15-17-pal3",
@@ -108,7 +251,7 @@
       },
       "iron": {
         "kind": "atLeast",
-        "value": 10.0,
+        "value": 9.0,
         "basis": "RDA"
       },
       "vitaminA": {
@@ -118,7 +261,7 @@
       },
       "vitaminB1": {
         "kind": "atLeast",
-        "value": 1.5,
+        "value": 1.2,
         "basis": "RDA"
       },
       "vitaminC": {
@@ -137,11 +280,12 @@
         "basis": "DG"
       }
     },
-    "verified": false
+    "source": "厚生労働省「日本人の食事摂取基準（2025年版）」策定検討会報告書 表16・表17（小児 15〜17歳 再掲）",
+    "verified": true
   },
   {
     "id": "f15-17-pal2",
-    "label": "女性 15〜17歳 身体活動レベル ふつう",
+    "label": "女性 15〜17歳 身体活動レベル ふつう（鉄は月経ありの値）",
     "ageMin": 15,
     "ageMax": 17,
     "sex": "female",
@@ -178,12 +322,154 @@
       },
       "iron": {
         "kind": "atLeast",
-        "value": 10.5,
+        "value": 11.0,
         "basis": "RDA"
       },
       "vitaminA": {
         "kind": "atLeast",
         "value": 650,
+        "basis": "RDA"
+      },
+      "vitaminB1": {
+        "kind": "atLeast",
+        "value": 1.0,
+        "basis": "RDA"
+      },
+      "vitaminC": {
+        "kind": "atLeast",
+        "value": 100,
+        "basis": "RDA"
+      },
+      "folate": {
+        "kind": "atLeast",
+        "value": 240,
+        "basis": "RDA"
+      },
+      "salt": {
+        "kind": "atMost",
+        "value": 6.5,
+        "basis": "DG"
+      }
+    },
+    "source": "厚生労働省「日本人の食事摂取基準（2025年版）」策定検討会報告書 表16・表17（小児 15〜17歳 再掲）",
+    "verified": true
+  },
+  {
+    "id": "m18-29-pal2",
+    "label": "男性 18〜29歳 身体活動レベル ふつう",
+    "ageMin": 18,
+    "ageMax": 29,
+    "sex": "male",
+    "activityLevel": 2,
+    "daily": {
+      "energy": {
+        "kind": "energy",
+        "value": 2600
+      },
+      "protein": {
+        "kind": "energyRatio",
+        "minPct": 13,
+        "maxPct": 20
+      },
+      "fat": {
+        "kind": "energyRatio",
+        "minPct": 20,
+        "maxPct": 30
+      },
+      "carbohydrate": {
+        "kind": "energyRatio",
+        "minPct": 50,
+        "maxPct": 65
+      },
+      "fiber": {
+        "kind": "atLeast",
+        "value": 20,
+        "basis": "DG"
+      },
+      "calcium": {
+        "kind": "atLeast",
+        "value": 800,
+        "basis": "RDA"
+      },
+      "iron": {
+        "kind": "atLeast",
+        "value": 7.0,
+        "basis": "RDA"
+      },
+      "vitaminA": {
+        "kind": "atLeast",
+        "value": 850,
+        "basis": "RDA"
+      },
+      "vitaminB1": {
+        "kind": "atLeast",
+        "value": 1.1,
+        "basis": "RDA"
+      },
+      "vitaminC": {
+        "kind": "atLeast",
+        "value": 100,
+        "basis": "RDA"
+      },
+      "folate": {
+        "kind": "atLeast",
+        "value": 240,
+        "basis": "RDA"
+      },
+      "salt": {
+        "kind": "atMost",
+        "value": 7.5,
+        "basis": "DG"
+      }
+    },
+    "source": "厚生労働省「日本人の食事摂取基準（2025年版）」策定検討会報告書 参考表2（推定エネルギー必要量）、各栄養素の食事摂取基準の表",
+    "verified": true
+  },
+  {
+    "id": "m30-49-pal2",
+    "label": "男性 30〜49歳 身体活動レベル ふつう",
+    "ageMin": 30,
+    "ageMax": 49,
+    "sex": "male",
+    "activityLevel": 2,
+    "daily": {
+      "energy": {
+        "kind": "energy",
+        "value": 2750
+      },
+      "protein": {
+        "kind": "energyRatio",
+        "minPct": 13,
+        "maxPct": 20
+      },
+      "fat": {
+        "kind": "energyRatio",
+        "minPct": 20,
+        "maxPct": 30
+      },
+      "carbohydrate": {
+        "kind": "energyRatio",
+        "minPct": 50,
+        "maxPct": 65
+      },
+      "fiber": {
+        "kind": "atLeast",
+        "value": 22,
+        "basis": "DG"
+      },
+      "calcium": {
+        "kind": "atLeast",
+        "value": 750,
+        "basis": "RDA"
+      },
+      "iron": {
+        "kind": "atLeast",
+        "value": 7.5,
+        "basis": "RDA"
+      },
+      "vitaminA": {
+        "kind": "atLeast",
+        "value": 900,
         "basis": "RDA"
       },
       "vitaminB1": {
@@ -203,11 +489,155 @@
       },
       "salt": {
         "kind": "atMost",
+        "value": 7.5,
+        "basis": "DG"
+      }
+    },
+    "source": "厚生労働省「日本人の食事摂取基準（2025年版）」策定検討会報告書 参考表2（推定エネルギー必要量）、各栄養素の食事摂取基準の表",
+    "verified": true
+  },
+  {
+    "id": "f30-49-pal2",
+    "label": "女性 30〜49歳 身体活動レベル ふつう（鉄は月経ありの値）",
+    "ageMin": 30,
+    "ageMax": 49,
+    "sex": "female",
+    "activityLevel": 2,
+    "daily": {
+      "energy": {
+        "kind": "energy",
+        "value": 2050
+      },
+      "protein": {
+        "kind": "energyRatio",
+        "minPct": 13,
+        "maxPct": 20
+      },
+      "fat": {
+        "kind": "energyRatio",
+        "minPct": 20,
+        "maxPct": 30
+      },
+      "carbohydrate": {
+        "kind": "energyRatio",
+        "minPct": 50,
+        "maxPct": 65
+      },
+      "fiber": {
+        "kind": "atLeast",
+        "value": 18,
+        "basis": "DG"
+      },
+      "calcium": {
+        "kind": "atLeast",
+        "value": 650,
+        "basis": "RDA"
+      },
+      "iron": {
+        "kind": "atLeast",
+        "value": 10.5,
+        "basis": "RDA"
+      },
+      "vitaminA": {
+        "kind": "atLeast",
+        "value": 700,
+        "basis": "RDA"
+      },
+      "vitaminB1": {
+        "kind": "atLeast",
+        "value": 0.9,
+        "basis": "RDA"
+      },
+      "vitaminC": {
+        "kind": "atLeast",
+        "value": 100,
+        "basis": "RDA"
+      },
+      "folate": {
+        "kind": "atLeast",
+        "value": 240,
+        "basis": "RDA"
+      },
+      "salt": {
+        "kind": "atMost",
         "value": 6.5,
         "basis": "DG"
       }
     },
-    "verified": false
+    "source": "厚生労働省「日本人の食事摂取基準（2025年版）」策定検討会報告書 参考表2（推定エネルギー必要量）、各栄養素の食事摂取基準の表",
+    "verified": true
+  },
+  {
+    "id": "f30-49-pal2-pregnant-mid",
+    "label": "女性 30〜49歳 身体活動レベル ふつう 妊娠中期（付加量を加えた値。鉄は月経なしの値＋付加量）",
+    "ageMin": 30,
+    "ageMax": 49,
+    "sex": "female",
+    "activityLevel": 2,
+    "condition": "pregnant-mid",
+    "daily": {
+      "energy": {
+        "kind": "energy",
+        "value": 2300
+      },
+      "protein": {
+        "kind": "energyRatio",
+        "minPct": 13,
+        "maxPct": 20
+      },
+      "fat": {
+        "kind": "energyRatio",
+        "minPct": 20,
+        "maxPct": 30
+      },
+      "carbohydrate": {
+        "kind": "energyRatio",
+        "minPct": 50,
+        "maxPct": 65
+      },
+      "fiber": {
+        "kind": "atLeast",
+        "value": 18,
+        "basis": "DG"
+      },
+      "calcium": {
+        "kind": "atLeast",
+        "value": 650,
+        "basis": "RDA"
+      },
+      "iron": {
+        "kind": "atLeast",
+        "value": 14.5,
+        "basis": "RDA"
+      },
+      "vitaminA": {
+        "kind": "atLeast",
+        "value": 700,
+        "basis": "RDA"
+      },
+      "vitaminB1": {
+        "kind": "atLeast",
+        "value": 1.1,
+        "basis": "RDA"
+      },
+      "vitaminC": {
+        "kind": "atLeast",
+        "value": 110,
+        "basis": "RDA"
+      },
+      "folate": {
+        "kind": "atLeast",
+        "value": 480,
+        "basis": "RDA"
+      },
+      "salt": {
+        "kind": "atMost",
+        "value": 6.5,
+        "basis": "DG"
+      }
+    },
+    "source": "厚生労働省「日本人の食事摂取基準（2025年版）」策定検討会報告書 参考表2（推定エネルギー必要量）、各栄養素の食事摂取基準の表（妊婦の付加量を加算）",
+    "verified": true
   },
   {
     "id": "m65-74-pal2",
@@ -238,7 +668,7 @@
       },
       "fiber": {
         "kind": "atLeast",
-        "value": 20,
+        "value": 21,
         "basis": "DG"
       },
       "calcium": {
@@ -258,7 +688,7 @@
       },
       "vitaminB1": {
         "kind": "atLeast",
-        "value": 1.2,
+        "value": 1.0,
         "basis": "RDA"
       },
       "vitaminC": {
@@ -277,6 +707,7 @@
         "basis": "DG"
       }
     },
-    "verified": false
+    "source": "厚生労働省「日本人の食事摂取基準（2025年版）」策定検討会報告書 参考表2（推定エネルギー必要量）、各栄養素の食事摂取基準の表",
+    "verified": true
   }
 ]

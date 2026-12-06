@@ -68,6 +68,13 @@ export function validateGameData(data: GameData): ValidationReport {
     if (c.condition !== dri.condition) errors.push(`customers/${c.id}: 妊娠などの条件が摂取基準 "${dri.id}" と合わない`)
   }
 
+  const dishTags = new Set(data.dishes.flatMap((d) => d.tags))
+  for (const c of data.customers) {
+    for (const tag of [...c.likes, ...c.dislikes]) {
+      if (!dishTags.has(tag)) warnings.push(`customers/${c.id}: タグ "${tag}" がついた料理が1つもない`)
+    }
+  }
+
   for (const d of data.dri) {
     if (!d.daily.energy) errors.push(`dri/${d.id}: エネルギーの目標がない`)
   }

@@ -34,6 +34,7 @@ export const foodSchema = z
   .object({
     id,
     mextCode: z.string().regex(/^\d{5}$/, '食品番号は5けたの数字'),
+    mextName: z.string().min(1),
     name: z.string().min(1),
     foodGroup: z.union([z.literal(1), z.literal(2), z.literal(3), z.literal(4), z.literal(5), z.literal(6)]).nullable(),
     per100g: nutrients,
@@ -75,6 +76,7 @@ export const driSchema = z
     activityLevel,
     condition: condition.optional(),
     daily: z.partialRecord(nutrientKey, nutrientTarget),
+    source: z.string().min(1),
     verified: z.boolean(),
   })
   .strict()

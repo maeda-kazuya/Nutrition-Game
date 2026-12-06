@@ -7,7 +7,7 @@
     "activityLevel": 2,
     "driId": "f15-17-pal2",
     "allergens": [],
-    "likes": ["fish"],
+    "likes": ["fish", "vegetable"],
     "dislikes": [],
     "greeting": "バランスのいい定食をお願いします！"
   },
@@ -20,8 +20,20 @@
     "driId": "m15-17-pal3",
     "allergens": [],
     "likes": ["meat", "rice"],
-    "dislikes": ["vegetable"],
+    "dislikes": [],
     "greeting": "部活帰りでおなかぺこぺこ！がっつり食べたい！"
+  },
+  {
+    "id": "misaki",
+    "name": "みさき",
+    "age": 16,
+    "sex": "female",
+    "activityLevel": 2,
+    "driId": "f15-17-pal2",
+    "allergens": [],
+    "likes": ["fruit", "dairy"],
+    "dislikes": ["fried"],
+    "greeting": "最近、階段をのぼるとふらふらするんです…"
   },
   {
     "id": "takeshi",
@@ -31,8 +43,93 @@
     "activityLevel": 2,
     "driId": "m65-74-pal2",
     "allergens": [],
-    "likes": ["fish"],
+    "likes": ["fish", "soup"],
     "dislikes": ["fried"],
     "greeting": "お医者さんに塩分をひかえるよう言われてね。"
+  },
+  {
+    "id": "yui",
+    "name": "ゆい",
+    "age": 8,
+    "sex": "female",
+    "activityLevel": 2,
+    "driId": "f8-9-pal2",
+    "allergens": ["egg"],
+    "likes": ["meat", "sweet"],
+    "dislikes": [],
+    "greeting": "（保護者）この子、卵アレルギーなんです。よろしくお願いします。"
+  },
+  {
+    "id": "daichi",
+    "name": "だいち",
+    "age": 24,
+    "sex": "male",
+    "activityLevel": 2,
+    "driId": "m18-29-pal2",
+    "allergens": [],
+    "likes": ["noodle", "meat"],
+    "dislikes": [],
+    "greeting": "給料日前でお金がないけど、体は大事にしたいんだ。"
+  },
+  {
+    "id": "kenta",
+    "name": "けんた",
+    "age": 16,
+    "sex": "male",
+    "activityLevel": 2,
+    "driId": "m15-17-pal2",
+    "allergens": [],
+    "likes": ["fried", "meat"],
+    "dislikes": ["vegetable"],
+    "greeting": "野菜はちょっと…。でも揚げ物は大好き！"
+  },
+  {
+    "id": "sakura",
+    "name": "さくら",
+    "age": 30,
+    "sex": "female",
+    "activityLevel": 2,
+    "condition": "pregnant-mid",
+    "driId": "f30-49-pal2-pregnant-mid",
+    "allergens": [],
+    "likes": ["fruit"],
+    "dislikes": [],
+    "greeting": "いま妊娠6か月なんです。赤ちゃんのためにも、しっかり食べたくて。"
+  },
+  {
+    "id": "father",
+    "name": "お父さん",
+    "age": 45,
+    "sex": "male",
+    "activityLevel": 2,
+    "driId": "m30-49-pal2",
+    "allergens": [],
+    "likes": ["meat", "rice"],
+    "dislikes": [],
+    "greeting": "家族3人でお願いします。"
+  },
+  {
+    "id": "mother",
+    "name": "お母さん",
+    "age": 43,
+    "sex": "female",
+    "activityLevel": 2,
+    "driId": "f30-49-pal2",
+    "allergens": [],
+    "likes": ["fish", "vegetable"],
+    "dislikes": [],
+    "greeting": "みんなの好きなものを入れてね。"
+  },
+  {
+    "id": "kouki",
+    "name": "こうき",
+    "age": 10,
+    "sex": "male",
+    "activityLevel": 2,
+    "driId": "m10-11-pal2",
+    "allergens": ["shrimp"],
+    "likes": ["fried", "sweet"],
+    "dislikes": ["fish"],
+    "greeting": "えびは食べられないよ。からあげがいい！"
   }
 ]

@@ -6,7 +6,7 @@
     "ingredients": [
       {
         "foodId": "rice-cooked",
-        "grams": 150
+        "grams": 180
       }
     ],
     "cookingMethod": "none",
@@ -19,7 +19,33 @@
     "ingredients": [
       {
         "foodId": "rice-cooked",
-        "grams": 250
+        "grams": 280
+      }
+    ],
+    "cookingMethod": "none",
+    "tags": ["rice"]
+  },
+  {
+    "id": "rice-small",
+    "name": "ごはん（小盛り）",
+    "category": "staple",
+    "ingredients": [
+      {
+        "foodId": "rice-cooked",
+        "grams": 120
+      }
+    ],
+    "cookingMethod": "none",
+    "tags": ["rice"]
+  },
+  {
+    "id": "brown-rice",
+    "name": "玄米ごはん",
+    "category": "staple",
+    "ingredients": [
+      {
+        "foodId": "brown-rice-cooked",
+        "grams": 180
       }
     ],
     "cookingMethod": "none",
@@ -27,16 +53,249 @@
   },
   {
     "id": "toast",
-    "name": "トースト",
+    "name": "バタートースト",
     "category": "staple",
     "ingredients": [
       {
         "foodId": "bread-white",
-        "grams": 60
+        "grams": 90
+      },
+      {
+        "foodId": "butter",
+        "grams": 5
       }
     ],
     "cookingMethod": "grill",
     "tags": ["bread"]
+  },
+  {
+    "id": "bread-rolls",
+    "name": "ロールパン（2個）",
+    "category": "staple",
+    "ingredients": [
+      {
+        "foodId": "bread-roll",
+        "grams": 60
+      }
+    ],
+    "cookingMethod": "none",
+    "tags": ["bread"]
+  },
+  {
+    "id": "kake-udon",
+    "name": "かけうどん",
+    "category": "staple",
+    "ingredients": [
+      {
+        "foodId": "udon-boiled",
+        "grams": 230
+      },
+      {
+        "foodId": "dashi",
+        "grams": 250
+      },
+      {
+        "foodId": "soy-sauce",
+        "grams": 15
+      },
+      {
+        "foodId": "mirin",
+        "grams": 10
+      },
+      {
+        "foodId": "green-onion",
+        "grams": 5
+      }
+    ],
+    "cookingMethod": "simmer",
+    "tags": ["noodle", "soup"]
+  },
+  {
+    "id": "zaru-soba",
+    "name": "ざるそば",
+    "category": "staple",
+    "ingredients": [
+      {
+        "foodId": "soba-boiled",
+        "grams": 200
+      },
+      {
+        "foodId": "dashi",
+        "grams": 40
+      },
+      {
+        "foodId": "soy-sauce",
+        "grams": 12
+      },
+      {
+        "foodId": "mirin",
+        "grams": 8
+      },
+      {
+        "foodId": "nori",
+        "grams": 1
+      },
+      {
+        "foodId": "green-onion",
+        "grams": 5
+      }
+    ],
+    "cookingMethod": "boil",
+    "tags": ["noodle"]
+  },
+  {
+    "id": "napolitan",
+    "name": "ナポリタン",
+    "category": "staple",
+    "ingredients": [
+      {
+        "foodId": "spaghetti-boiled",
+        "grams": 200
+      },
+      {
+        "foodId": "onion",
+        "grams": 30
+      },
+      {
+        "foodId": "green-pepper",
+        "grams": 15
+      },
+      {
+        "foodId": "ketchup",
+        "grams": 30
+      },
+      {
+        "foodId": "vegetable-oil",
+        "grams": 5
+      }
+    ],
+    "cookingMethod": "saute",
+    "tags": ["noodle"]
+  },
+  {
+    "id": "grilled-salmon",
+    "name": "さけの塩焼き",
+    "category": "main",
+    "ingredients": [
+      {
+        "foodId": "salmon",
+        "grams": 80
+      },
+      {
+        "foodId": "salt",
+        "grams": 0.6
+      }
+    ],
+    "cookingMethod": "grill",
+    "tags": ["fish"]
+  },
+  {
+    "id": "salmon-meuniere",
+    "name": "さけのムニエル",
+    "category": "main",
+    "ingredients": [
+      {
+        "foodId": "salmon",
+        "grams": 80
+      },
+      {
+        "foodId": "flour",
+        "grams": 5
+      },
+      {
+        "foodId": "butter",
+        "grams": 5
+      },
+      {
+        "foodId": "vegetable-oil",
+        "grams": 2
+      },
+      {
+        "foodId": "salt",
+        "grams": 0.5
+      }
+    ],
+    "cookingMethod": "saute",
+    "tags": ["fish"]
+  },
+  {
+    "id": "mackerel-miso",
+    "name": "さばのみそ煮",
+    "category": "main",
+    "ingredients": [
+      {
+        "foodId": "mackerel",
+        "grams": 80
+      },
+      {
+        "foodId": "miso",
+        "grams": 10
+      },
+      {
+        "foodId": "sugar",
+        "grams": 5
+      },
+      {
+        "foodId": "mirin",
+        "grams": 5
+      }
+    ],
+    "cookingMethod": "simmer",
+    "tags": ["fish"]
+  },
+  {
+    "id": "grilled-saury",
+    "name": "さんまの塩焼き（大根おろし）",
+    "category": "main",
+    "ingredients": [
+      {
+        "foodId": "saury",
+        "grams": 100
+      },
+      {
+        "foodId": "salt",
+        "grams": 0.8
+      },
+      {
+        "foodId": "daikon",
+        "grams": 40
+      }
+    ],
+    "cookingMethod": "grill",
+    "tags": ["fish"]
+  },
+  {
+    "id": "aji-fry",
+    "name": "あじフライ",
+    "category": "main",
+    "ingredients": [
+      {
+        "foodId": "horse-mackerel",
+        "grams": 80
+      },
+      {
+        "foodId": "flour",
+        "grams": 5
+      },
+      {
+        "foodId": "egg",
+        "grams": 8
+      },
+      {
+        "foodId": "panko",
+        "grams": 8
+      },
+      {
+        "foodId": "vegetable-oil",
+        "grams": 8
+      },
+      {
+        "foodId": "worcester-sauce",
+        "grams": 8
+      }
+    ],
+    "cookingMethod": "fry",
+    "tags": ["fish", "fried"]
   },
   {
     "id": "chicken-saute",
@@ -60,21 +319,169 @@
     "tags": ["meat"]
   },
   {
-    "id": "grilled-salmon",
-    "name": "焼きざけ",
+    "id": "karaage",
+    "name": "鶏のから揚げ",
     "category": "main",
     "ingredients": [
       {
-        "foodId": "salmon",
-        "grams": 80
+        "foodId": "chicken-thigh",
+        "grams": 100
       },
       {
         "foodId": "soy-sauce",
-        "grams": 3
+        "grams": 6
+      },
+      {
+        "foodId": "potato-starch",
+        "grams": 8
+      },
+      {
+        "foodId": "vegetable-oil",
+        "grams": 10
       }
     ],
-    "cookingMethod": "grill",
-    "tags": ["fish"]
+    "cookingMethod": "fry",
+    "tags": ["meat", "fried"]
+  },
+  {
+    "id": "ginger-pork",
+    "name": "豚肉のしょうが焼き",
+    "category": "main",
+    "ingredients": [
+      {
+        "foodId": "pork-loin",
+        "grams": 90
+      },
+      {
+        "foodId": "onion",
+        "grams": 30
+      },
+      {
+        "foodId": "soy-sauce",
+        "grams": 9
+      },
+      {
+        "foodId": "mirin",
+        "grams": 6
+      },
+      {
+        "foodId": "vegetable-oil",
+        "grams": 4
+      }
+    ],
+    "cookingMethod": "saute",
+    "tags": ["meat"]
+  },
+  {
+    "id": "tonkatsu",
+    "name": "とんかつ",
+    "category": "main",
+    "ingredients": [
+      {
+        "foodId": "pork-loin",
+        "grams": 100
+      },
+      {
+        "foodId": "flour",
+        "grams": 6
+      },
+      {
+        "foodId": "egg",
+        "grams": 10
+      },
+      {
+        "foodId": "panko",
+        "grams": 10
+      },
+      {
+        "foodId": "vegetable-oil",
+        "grams": 12
+      },
+      {
+        "foodId": "worcester-sauce",
+        "grams": 10
+      }
+    ],
+    "cookingMethod": "fry",
+    "tags": ["meat", "fried"]
+  },
+  {
+    "id": "hamburg",
+    "name": "ハンバーグ",
+    "category": "main",
+    "ingredients": [
+      {
+        "foodId": "ground-beef",
+        "grams": 50
+      },
+      {
+        "foodId": "ground-pork",
+        "grams": 30
+      },
+      {
+        "foodId": "onion",
+        "grams": 30
+      },
+      {
+        "foodId": "egg",
+        "grams": 8
+      },
+      {
+        "foodId": "panko",
+        "grams": 6
+      },
+      {
+        "foodId": "milk",
+        "grams": 10
+      },
+      {
+        "foodId": "vegetable-oil",
+        "grams": 3
+      },
+      {
+        "foodId": "ketchup",
+        "grams": 10
+      },
+      {
+        "foodId": "worcester-sauce",
+        "grams": 5
+      }
+    ],
+    "cookingMethod": "saute",
+    "tags": ["meat"]
+  },
+  {
+    "id": "tofu-hamburg",
+    "name": "豆腐ハンバーグ（卵なし）",
+    "category": "main",
+    "ingredients": [
+      {
+        "foodId": "tofu-firm",
+        "grams": 80
+      },
+      {
+        "foodId": "ground-chicken",
+        "grams": 40
+      },
+      {
+        "foodId": "onion",
+        "grams": 20
+      },
+      {
+        "foodId": "potato-starch",
+        "grams": 5
+      },
+      {
+        "foodId": "vegetable-oil",
+        "grams": 3
+      },
+      {
+        "foodId": "soy-sauce",
+        "grams": 6
+      }
+    ],
+    "cookingMethod": "saute",
+    "tags": ["meat", "soy"]
   },
   {
     "id": "tamagoyaki",
@@ -83,7 +490,11 @@
     "ingredients": [
       {
         "foodId": "egg",
-        "grams": 60
+        "grams": 100
+      },
+      {
+        "foodId": "sugar",
+        "grams": 3
       },
       {
         "foodId": "vegetable-oil",
@@ -98,13 +509,232 @@
     "tags": ["egg"]
   },
   {
+    "id": "nikujaga",
+    "name": "肉じゃが",
+    "category": "main",
+    "ingredients": [
+      {
+        "foodId": "beef-thigh",
+        "grams": 50
+      },
+      {
+        "foodId": "potato",
+        "grams": 100
+      },
+      {
+        "foodId": "onion",
+        "grams": 50
+      },
+      {
+        "foodId": "carrot",
+        "grams": 20
+      },
+      {
+        "foodId": "sugar",
+        "grams": 6
+      },
+      {
+        "foodId": "soy-sauce",
+        "grams": 12
+      },
+      {
+        "foodId": "mirin",
+        "grams": 6
+      },
+      {
+        "foodId": "vegetable-oil",
+        "grams": 3
+      }
+    ],
+    "cookingMethod": "simmer",
+    "tags": ["meat"]
+  },
+  {
+    "id": "mapo-tofu",
+    "name": "麻婆豆腐",
+    "category": "main",
+    "ingredients": [
+      {
+        "foodId": "tofu-firm",
+        "grams": 120
+      },
+      {
+        "foodId": "ground-pork",
+        "grams": 40
+      },
+      {
+        "foodId": "green-onion",
+        "grams": 10
+      },
+      {
+        "foodId": "miso",
+        "grams": 6
+      },
+      {
+        "foodId": "soy-sauce",
+        "grams": 6
+      },
+      {
+        "foodId": "potato-starch",
+        "grams": 3
+      },
+      {
+        "foodId": "sesame-oil",
+        "grams": 3
+      },
+      {
+        "foodId": "vegetable-oil",
+        "grams": 3
+      }
+    ],
+    "cookingMethod": "simmer",
+    "tags": ["soy", "meat"]
+  },
+  {
+    "id": "liver-nimono",
+    "name": "鶏レバーの甘辛煮",
+    "category": "main",
+    "ingredients": [
+      {
+        "foodId": "chicken-liver",
+        "grams": 60
+      },
+      {
+        "foodId": "soy-sauce",
+        "grams": 8
+      },
+      {
+        "foodId": "sugar",
+        "grams": 4
+      },
+      {
+        "foodId": "mirin",
+        "grams": 6
+      }
+    ],
+    "cookingMethod": "simmer",
+    "tags": ["meat"]
+  },
+  {
+    "id": "natto",
+    "name": "納豆",
+    "category": "main",
+    "ingredients": [
+      {
+        "foodId": "natto",
+        "grams": 40
+      },
+      {
+        "foodId": "soy-sauce",
+        "grams": 3
+      },
+      {
+        "foodId": "green-onion",
+        "grams": 3
+      }
+    ],
+    "cookingMethod": "none",
+    "tags": ["soy"]
+  },
+  {
+    "id": "chinjao",
+    "name": "チンジャオロース",
+    "category": "main",
+    "ingredients": [
+      {
+        "foodId": "beef-thigh",
+        "grams": 60
+      },
+      {
+        "foodId": "green-pepper",
+        "grams": 50
+      },
+      {
+        "foodId": "potato-starch",
+        "grams": 3
+      },
+      {
+        "foodId": "vegetable-oil",
+        "grams": 6
+      },
+      {
+        "foodId": "soy-sauce",
+        "grams": 8
+      },
+      {
+        "foodId": "sugar",
+        "grams": 2
+      }
+    ],
+    "cookingMethod": "saute",
+    "tags": ["meat"]
+  },
+  {
+    "id": "ebi-fry",
+    "name": "えびフライ",
+    "category": "main",
+    "ingredients": [
+      {
+        "foodId": "shrimp",
+        "grams": 60
+      },
+      {
+        "foodId": "flour",
+        "grams": 5
+      },
+      {
+        "foodId": "egg",
+        "grams": 8
+      },
+      {
+        "foodId": "panko",
+        "grams": 8
+      },
+      {
+        "foodId": "vegetable-oil",
+        "grams": 8
+      }
+    ],
+    "cookingMethod": "fry",
+    "tags": ["seafood", "fried"]
+  },
+  {
     "id": "spinach-ohitashi",
     "name": "ほうれんそうのおひたし",
     "category": "side",
     "ingredients": [
       {
         "foodId": "spinach-boiled",
-        "grams": 70
+        "grams": 80
+      },
+      {
+        "foodId": "soy-sauce",
+        "grams": 4
+      },
+      {
+        "foodId": "dashi",
+        "grams": 5
+      }
+    ],
+    "cookingMethod": "boil",
+    "tags": ["vegetable"]
+  },
+  {
+    "id": "komatsuna-goma",
+    "name": "こまつなのごまあえ",
+    "category": "side",
+    "ingredients": [
+      {
+        "foodId": "komatsuna-boiled",
+        "grams": 80
+      },
+      {
+        "foodId": "sesame",
+        "grams": 5
+      },
+      {
+        "foodId": "sugar",
+        "grams": 3
       },
       {
         "foodId": "soy-sauce",
@@ -115,7 +745,24 @@
     "tags": ["vegetable"]
   },
   {
-    "id": "cabbage-carrot-salad",
+    "id": "broccoli-mayo",
+    "name": "ブロッコリーのマヨネーズあえ",
+    "category": "side",
+    "ingredients": [
+      {
+        "foodId": "broccoli-boiled",
+        "grams": 60
+      },
+      {
+        "foodId": "mayonnaise",
+        "grams": 10
+      }
+    ],
+    "cookingMethod": "boil",
+    "tags": ["vegetable"]
+  },
+  {
+    "id": "cabbage-salad",
     "name": "キャベツとにんじんのサラダ",
     "category": "side",
     "ingredients": [
@@ -130,14 +777,258 @@
       {
         "foodId": "vegetable-oil",
         "grams": 5
+      },
+      {
+        "foodId": "vinegar",
+        "grams": 5
+      },
+      {
+        "foodId": "salt",
+        "grams": 0.5
       }
     ],
     "cookingMethod": "raw",
     "tags": ["vegetable"]
   },
   {
+    "id": "tomato-salad",
+    "name": "トマトサラダ",
+    "category": "side",
+    "ingredients": [
+      {
+        "foodId": "tomato",
+        "grams": 100
+      },
+      {
+        "foodId": "onion",
+        "grams": 10
+      },
+      {
+        "foodId": "vegetable-oil",
+        "grams": 4
+      },
+      {
+        "foodId": "vinegar",
+        "grams": 4
+      },
+      {
+        "foodId": "salt",
+        "grams": 0.3
+      }
+    ],
+    "cookingMethod": "raw",
+    "tags": ["vegetable"]
+  },
+  {
+    "id": "potato-salad",
+    "name": "ポテトサラダ",
+    "category": "side",
+    "ingredients": [
+      {
+        "foodId": "potato",
+        "grams": 80
+      },
+      {
+        "foodId": "cucumber",
+        "grams": 20
+      },
+      {
+        "foodId": "carrot",
+        "grams": 10
+      },
+      {
+        "foodId": "mayonnaise",
+        "grams": 12
+      },
+      {
+        "foodId": "salt",
+        "grams": 0.3
+      }
+    ],
+    "cookingMethod": "boil",
+    "tags": ["vegetable"]
+  },
+  {
+    "id": "hijiki-ni",
+    "name": "ひじきの煮物",
+    "category": "side",
+    "ingredients": [
+      {
+        "foodId": "hijiki-dried",
+        "grams": 8
+      },
+      {
+        "foodId": "carrot",
+        "grams": 15
+      },
+      {
+        "foodId": "aburaage",
+        "grams": 10
+      },
+      {
+        "foodId": "vegetable-oil",
+        "grams": 3
+      },
+      {
+        "foodId": "soy-sauce",
+        "grams": 6
+      },
+      {
+        "foodId": "sugar",
+        "grams": 3
+      },
+      {
+        "foodId": "mirin",
+        "grams": 3
+      }
+    ],
+    "cookingMethod": "simmer",
+    "tags": ["vegetable"]
+  },
+  {
+    "id": "kinpira",
+    "name": "きんぴらごぼう",
+    "category": "side",
+    "ingredients": [
+      {
+        "foodId": "burdock",
+        "grams": 50
+      },
+      {
+        "foodId": "carrot",
+        "grams": 15
+      },
+      {
+        "foodId": "sesame-oil",
+        "grams": 3
+      },
+      {
+        "foodId": "soy-sauce",
+        "grams": 6
+      },
+      {
+        "foodId": "sugar",
+        "grams": 3
+      },
+      {
+        "foodId": "sesame",
+        "grams": 1
+      }
+    ],
+    "cookingMethod": "saute",
+    "tags": ["vegetable"]
+  },
+  {
+    "id": "pumpkin-ni",
+    "name": "かぼちゃの煮物",
+    "category": "side",
+    "ingredients": [
+      {
+        "foodId": "pumpkin",
+        "grams": 100
+      },
+      {
+        "foodId": "sugar",
+        "grams": 4
+      },
+      {
+        "foodId": "soy-sauce",
+        "grams": 5
+      },
+      {
+        "foodId": "mirin",
+        "grams": 4
+      }
+    ],
+    "cookingMethod": "simmer",
+    "tags": ["vegetable", "sweet"]
+  },
+  {
+    "id": "sunomono",
+    "name": "きゅうりとわかめの酢の物",
+    "category": "side",
+    "ingredients": [
+      {
+        "foodId": "cucumber",
+        "grams": 50
+      },
+      {
+        "foodId": "wakame-dried",
+        "grams": 1
+      },
+      {
+        "foodId": "shirasu",
+        "grams": 5
+      },
+      {
+        "foodId": "vinegar",
+        "grams": 8
+      },
+      {
+        "foodId": "sugar",
+        "grams": 3
+      },
+      {
+        "foodId": "salt",
+        "grams": 0.3
+      }
+    ],
+    "cookingMethod": "raw",
+    "tags": ["vegetable"]
+  },
+  {
+    "id": "yasai-itame",
+    "name": "野菜炒め",
+    "category": "side",
+    "ingredients": [
+      {
+        "foodId": "cabbage",
+        "grams": 60
+      },
+      {
+        "foodId": "bean-sprouts",
+        "grams": 50
+      },
+      {
+        "foodId": "carrot",
+        "grams": 15
+      },
+      {
+        "foodId": "green-pepper",
+        "grams": 15
+      },
+      {
+        "foodId": "pork-belly",
+        "grams": 20
+      },
+      {
+        "foodId": "vegetable-oil",
+        "grams": 5
+      },
+      {
+        "foodId": "salt",
+        "grams": 0.6
+      }
+    ],
+    "cookingMethod": "saute",
+    "tags": ["vegetable", "meat"]
+  },
+  {
+    "id": "steamed-potato",
+    "name": "ふかしいも",
+    "category": "side",
+    "ingredients": [
+      {
+        "foodId": "sweet-potato",
+        "grams": 100
+      }
+    ],
+    "cookingMethod": "steam",
+    "tags": ["sweet"]
+  },
+  {
     "id": "tofu-miso-soup",
-    "name": "豆腐のみそ汁",
+    "name": "豆腐とわかめのみそ汁",
     "category": "soup",
     "ingredients": [
       {
@@ -145,12 +1036,177 @@
         "grams": 30
       },
       {
+        "foodId": "wakame-dried",
+        "grams": 1
+      },
+      {
         "foodId": "miso",
         "grams": 12
+      },
+      {
+        "foodId": "dashi",
+        "grams": 150
+      },
+      {
+        "foodId": "green-onion",
+        "grams": 3
       }
     ],
     "cookingMethod": "simmer",
     "tags": ["soup"]
+  },
+  {
+    "id": "veg-miso-soup-low-salt",
+    "name": "具だくさん減塩みそ汁",
+    "category": "soup",
+    "ingredients": [
+      {
+        "foodId": "daikon",
+        "grams": 30
+      },
+      {
+        "foodId": "carrot",
+        "grams": 10
+      },
+      {
+        "foodId": "aburaage",
+        "grams": 5
+      },
+      {
+        "foodId": "green-onion",
+        "grams": 5
+      },
+      {
+        "foodId": "miso-low-salt",
+        "grams": 10
+      },
+      {
+        "foodId": "dashi",
+        "grams": 120
+      }
+    ],
+    "cookingMethod": "simmer",
+    "tags": ["soup"]
+  },
+  {
+    "id": "clam-miso-soup",
+    "name": "あさりのみそ汁",
+    "category": "soup",
+    "ingredients": [
+      {
+        "foodId": "clam",
+        "grams": 30
+      },
+      {
+        "foodId": "miso",
+        "grams": 12
+      },
+      {
+        "foodId": "dashi",
+        "grams": 150
+      }
+    ],
+    "cookingMethod": "simmer",
+    "tags": ["soup", "seafood"]
+  },
+  {
+    "id": "tonjiru",
+    "name": "豚汁",
+    "category": "soup",
+    "ingredients": [
+      {
+        "foodId": "pork-belly",
+        "grams": 20
+      },
+      {
+        "foodId": "daikon",
+        "grams": 30
+      },
+      {
+        "foodId": "carrot",
+        "grams": 15
+      },
+      {
+        "foodId": "burdock",
+        "grams": 15
+      },
+      {
+        "foodId": "aburaage",
+        "grams": 5
+      },
+      {
+        "foodId": "miso",
+        "grams": 14
+      },
+      {
+        "foodId": "dashi",
+        "grams": 180
+      },
+      {
+        "foodId": "green-onion",
+        "grams": 5
+      }
+    ],
+    "cookingMethod": "simmer",
+    "tags": ["soup", "meat"]
+  },
+  {
+    "id": "veg-soup",
+    "name": "野菜スープ",
+    "category": "soup",
+    "ingredients": [
+      {
+        "foodId": "cabbage",
+        "grams": 30
+      },
+      {
+        "foodId": "onion",
+        "grams": 20
+      },
+      {
+        "foodId": "carrot",
+        "grams": 10
+      },
+      {
+        "foodId": "salt",
+        "grams": 0.8
+      }
+    ],
+    "cookingMethod": "simmer",
+    "tags": ["soup"]
+  },
+  {
+    "id": "egg-soup",
+    "name": "かき玉スープ",
+    "category": "soup",
+    "ingredients": [
+      {
+        "foodId": "egg",
+        "grams": 25
+      },
+      {
+        "foodId": "dashi",
+        "grams": 150
+      },
+      {
+        "foodId": "soy-sauce",
+        "grams": 3
+      },
+      {
+        "foodId": "salt",
+        "grams": 0.5
+      },
+      {
+        "foodId": "potato-starch",
+        "grams": 2
+      },
+      {
+        "foodId": "green-onion",
+        "grams": 3
+      }
+    ],
+    "cookingMethod": "simmer",
+    "tags": ["soup", "egg"]
   },
   {
     "id": "glass-of-milk",
@@ -164,5 +1220,87 @@
     ],
     "cookingMethod": "none",
     "tags": ["dairy"]
+  },
+  {
+    "id": "yogurt",
+    "name": "ヨーグルト",
+    "category": "extra",
+    "ingredients": [
+      {
+        "foodId": "yogurt",
+        "grams": 100
+      },
+      {
+        "foodId": "sugar",
+        "grams": 5
+      }
+    ],
+    "cookingMethod": "none",
+    "tags": ["dairy", "sweet"]
+  },
+  {
+    "id": "banana",
+    "name": "バナナ",
+    "category": "extra",
+    "ingredients": [
+      {
+        "foodId": "banana",
+        "grams": 100
+      }
+    ],
+    "cookingMethod": "none",
+    "tags": ["fruit", "sweet"]
+  },
+  {
+    "id": "mandarin",
+    "name": "みかん",
+    "category": "extra",
+    "ingredients": [
+      {
+        "foodId": "mandarin",
+        "grams": 100
+      }
+    ],
+    "cookingMethod": "none",
+    "tags": ["fruit", "sweet"]
+  },
+  {
+    "id": "strawberries",
+    "name": "いちご",
+    "category": "extra",
+    "ingredients": [
+      {
+        "foodId": "strawberry",
+        "grams": 100
+      }
+    ],
+    "cookingMethod": "none",
+    "tags": ["fruit", "sweet"]
+  },
+  {
+    "id": "kiwi",
+    "name": "キウイフルーツ",
+    "category": "extra",
+    "ingredients": [
+      {
+        "foodId": "kiwi",
+        "grams": 80
+      }
+    ],
+    "cookingMethod": "none",
+    "tags": ["fruit", "sweet"]
+  },
+  {
+    "id": "apple",
+    "name": "りんご",
+    "category": "extra",
+    "ingredients": [
+      {
+        "foodId": "apple",
+        "grams": 100
+      }
+    ],
+    "cookingMethod": "none",
+    "tags": ["fruit", "sweet"]
   }
 ]
