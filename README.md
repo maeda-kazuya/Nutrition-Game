@@ -32,6 +32,13 @@ npm run dev
 | `npm run format`        | Prettier で整形する                                                                    |
 | `npm run validate:data` | ゲームデータ（JSON）を確かめる。`-- --strict` で、原本で確かめていない値もエラーにする |
 
+## 公開（GitHub Pages）
+
+`main` に push すると、`.github/workflows/deploy-pages.yml` がチェック（型・Lint・整形・単体テスト・`validate:data --strict`・E2E）を通してから GitHub Pages に公開する。
+
+- 最初の1回だけ、リポジトリの Settings → Pages → Source を「GitHub Actions」にする
+- Pages では `https://<ユーザー名>.github.io/<リポジトリ名>/` で開くので、ビルド時に `BASE_PATH` でパスを渡している（手元では `/` のまま）
+
 ## ディレクトリ構成
 
 ```
