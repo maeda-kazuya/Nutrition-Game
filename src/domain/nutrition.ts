@@ -1,4 +1,12 @@
-import { NUTRIENT_KEYS, type Dish, type DriEntry, type Food, type NutrientKey, type Nutrients } from './types'
+import {
+  NUTRIENT_KEYS,
+  type Dish,
+  type DriEntry,
+  type Food,
+  type FoodGroup,
+  type NutrientKey,
+  type Nutrients,
+} from './types'
 
 /** 1食は1日の何分の1か */
 export const MEALS_PER_DAY = 3
@@ -18,9 +26,25 @@ export function addNutrients(a: Nutrients, b: Nutrients): Nutrients {
   return Object.fromEntries(NUTRIENT_KEYS.map((k) => [k, a[k] + b[k]])) as Nutrients
 }
 
+/** 同じ foods 配列で何度も計算するので、食品の索引と料理ごとの結果を覚えておく */
+const foodIndexCache = new WeakMap<Food[], Map<string, Food>>()
+const dishNutrientCache = new WeakMap<Food[], WeakMap<Dish, Nutrients>>()
+
+function foodIndex(foods: Food[]): Map<string, Food> {
+  let byId = foodIndexCache.get(foods)
+  if (!byId) {
+    byId = new Map(foods.map((f) => [f.id, f]))
+    foodIndexCache.set(foods, byId)
+  }
+  return byId
+}
+
 /** 料理1品の栄養値を、材料のグラム数から合計する */
 export function sumDishNutrients(dish: Dish, foods: Food[]): Nutrients {
-  const byId = new Map(foods.map((f) => [f.id, f]))
+  let cache = dishNutrientCache.get(foods)
+  const cached = cache?.get(dish)
+  if (cached) return cached
+  const byId = foodIndex(foods)
   let total = emptyNutrients()
   for (const ing of dish.ingredients) {
     const food = byId.get(ing.foodId)
@@ -29,10 +53,26 @@ export function sumDishNutrients(dish: Dish, foods: Food[]): Nutrients {
     const part = Object.fromEntries(NUTRIENT_KEYS.map((k) => [k, food.per100g[k] * ratio])) as Nutrients
     total = addNutrients(total, part)
   }
+  if (!cache) {
+    cache = new WeakMap()
+    dishNutrientCache.set(foods, cache)
+  }
+  cache.set(dish, total)
   return total
 }
 
 /** 献立（料理の組み合わせ）の栄養値を合計する */
+/** 料理の食品群（1〜6）。調味料など群のない食品は入れない */
+export function dishFoodGroups(dish: Dish, foods: Food[]): FoodGroup[] {
+  const byId = foodIndex(foods)
+  const groups = new Set<FoodGroup>()
+  for (const ing of dish.ingredients) {
+    const g = byId.get(ing.foodId)?.foodGroup
+    if (g) groups.add(g)
+  }
+  return [...groups].sort()
+}
+
 export function sumMenuNutrients(dishes: Dish[], foods: Food[]): Nutrients {
   return dishes.reduce((acc, d) => addNutrients(acc, sumDishNutrients(d, foods)), emptyNutrients())
 }
@@ -40,7 +80,7 @@ export function sumMenuNutrients(dishes: Dish[], foods: Food[]): Nutrients {
 /** 料理の値段（円）。priceOverride があればそれを使い、なければ材料から計算して整数に丸める */
 export function dishPrice(dish: Dish, foods: Food[]): number {
   if (dish.priceOverride !== undefined) return dish.priceOverride
-  const byId = new Map(foods.map((f) => [f.id, f]))
+  const byId = foodIndex(foods)
   const raw = dish.ingredients.reduce(
     (sum, ing) => sum + (byId.get(ing.foodId)?.pricePer100g ?? 0) * (ing.grams / 100),
     0,

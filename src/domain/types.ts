@@ -99,6 +99,17 @@ export const DISH_CATEGORY_LABELS: Record<DishCategory, string> = {
   extra: 'その他',
 }
 
+/** 献立の枠の数（区分ごとに何品まで置けるか）。ステージで上書きできる */
+export type MenuSlots = Record<DishCategory, number>
+
+export const DEFAULT_SLOTS: MenuSlots = {
+  staple: 1,
+  main: 1,
+  side: 2,
+  soup: 1,
+  extra: 1,
+}
+
 export const COOKING_METHODS = ['raw', 'boil', 'simmer', 'grill', 'saute', 'fry', 'steam', 'none'] as const
 export type CookingMethod = (typeof COOKING_METHODS)[number]
 
@@ -178,6 +189,8 @@ export type Stage = {
   objectiveIds: string[]
   /** 評価する栄養素。ない場合は既定の11項目（葉酸以外） */
   scoredNutrients?: NutrientKey[]
+  /** 区分ごとの枠の数。書いた区分だけ DEFAULT_SLOTS を上書きする */
+  slots?: Partial<MenuSlots>
   hints: string[]
 }
 

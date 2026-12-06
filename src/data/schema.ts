@@ -112,6 +112,7 @@ export const stageSchema = z
     budget: z.number().positive(),
     objectiveIds: z.array(z.string()).min(1),
     scoredNutrients: z.array(nutrientKey).optional(),
+    slots: z.partialRecord(z.enum(DISH_CATEGORIES), z.number().int().min(0).max(4)).optional(),
     hints: z.array(z.string()),
   })
   .strict() satisfies z.ZodType<Stage>
