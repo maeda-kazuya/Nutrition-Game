@@ -1,0 +1,43 @@
+[
+  {
+    "id": "stage-01",
+    "order": 1,
+    "title": "はじめての営業（一汁三菜）",
+    "customerIds": ["haruka"],
+    "availableDishIds": [
+      "rice",
+      "toast",
+      "chicken-saute",
+      "grilled-salmon",
+      "tamagoyaki",
+      "spinach-ohitashi",
+      "cabbage-carrot-salad",
+      "tofu-miso-soup",
+      "glass-of-milk"
+    ],
+    "budget": 700,
+    "objectiveIds": ["LO2", "LO4"],
+    "hints": ["主食・主菜・副菜・汁物の枠を全部うめてみよう", "副菜がないと、ビタミンや食物繊維が足りなくなりやすいよ"]
+  },
+  {
+    "id": "stage-02",
+    "order": 2,
+    "title": "部活帰りのそうた",
+    "customerIds": ["souta"],
+    "availableDishIds": [
+      "rice",
+      "toast",
+      "chicken-saute",
+      "grilled-salmon",
+      "tamagoyaki",
+      "spinach-ohitashi",
+      "cabbage-carrot-salad",
+      "tofu-miso-soup",
+      "glass-of-milk",
+      "rice-large"
+    ],
+    "budget": 900,
+    "objectiveIds": ["LO3", "LO1"],
+    "hints": ["そうたさんは1日に約3000kcal必要。1食で約1000kcalが目安だよ", "たんぱく質は主菜や牛乳でとれるよ"]
+  }
+]

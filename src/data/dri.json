@@ -1,0 +1,282 @@
+[
+  {
+    "id": "m15-17-pal2",
+    "label": "男性 15〜17歳 身体活動レベル ふつう",
+    "ageMin": 15,
+    "ageMax": 17,
+    "sex": "male",
+    "activityLevel": 2,
+    "daily": {
+      "energy": {
+        "kind": "energy",
+        "value": 2800
+      },
+      "protein": {
+        "kind": "energyRatio",
+        "minPct": 13,
+        "maxPct": 20
+      },
+      "fat": {
+        "kind": "energyRatio",
+        "minPct": 20,
+        "maxPct": 30
+      },
+      "carbohydrate": {
+        "kind": "energyRatio",
+        "minPct": 50,
+        "maxPct": 65
+      },
+      "fiber": {
+        "kind": "atLeast",
+        "value": 19,
+        "basis": "DG"
+      },
+      "calcium": {
+        "kind": "atLeast",
+        "value": 800,
+        "basis": "RDA"
+      },
+      "iron": {
+        "kind": "atLeast",
+        "value": 10.0,
+        "basis": "RDA"
+      },
+      "vitaminA": {
+        "kind": "atLeast",
+        "value": 900,
+        "basis": "RDA"
+      },
+      "vitaminB1": {
+        "kind": "atLeast",
+        "value": 1.5,
+        "basis": "RDA"
+      },
+      "vitaminC": {
+        "kind": "atLeast",
+        "value": 100,
+        "basis": "RDA"
+      },
+      "folate": {
+        "kind": "atLeast",
+        "value": 240,
+        "basis": "RDA"
+      },
+      "salt": {
+        "kind": "atMost",
+        "value": 7.5,
+        "basis": "DG"
+      }
+    },
+    "verified": false
+  },
+  {
+    "id": "m15-17-pal3",
+    "label": "男性 15〜17歳 身体活動レベル 高い",
+    "ageMin": 15,
+    "ageMax": 17,
+    "sex": "male",
+    "activityLevel": 3,
+    "daily": {
+      "energy": {
+        "kind": "energy",
+        "value": 3150
+      },
+      "protein": {
+        "kind": "energyRatio",
+        "minPct": 13,
+        "maxPct": 20
+      },
+      "fat": {
+        "kind": "energyRatio",
+        "minPct": 20,
+        "maxPct": 30
+      },
+      "carbohydrate": {
+        "kind": "energyRatio",
+        "minPct": 50,
+        "maxPct": 65
+      },
+      "fiber": {
+        "kind": "atLeast",
+        "value": 19,
+        "basis": "DG"
+      },
+      "calcium": {
+        "kind": "atLeast",
+        "value": 800,
+        "basis": "RDA"
+      },
+      "iron": {
+        "kind": "atLeast",
+        "value": 10.0,
+        "basis": "RDA"
+      },
+      "vitaminA": {
+        "kind": "atLeast",
+        "value": 900,
+        "basis": "RDA"
+      },
+      "vitaminB1": {
+        "kind": "atLeast",
+        "value": 1.5,
+        "basis": "RDA"
+      },
+      "vitaminC": {
+        "kind": "atLeast",
+        "value": 100,
+        "basis": "RDA"
+      },
+      "folate": {
+        "kind": "atLeast",
+        "value": 240,
+        "basis": "RDA"
+      },
+      "salt": {
+        "kind": "atMost",
+        "value": 7.5,
+        "basis": "DG"
+      }
+    },
+    "verified": false
+  },
+  {
+    "id": "f15-17-pal2",
+    "label": "女性 15〜17歳 身体活動レベル ふつう",
+    "ageMin": 15,
+    "ageMax": 17,
+    "sex": "female",
+    "activityLevel": 2,
+    "daily": {
+      "energy": {
+        "kind": "energy",
+        "value": 2300
+      },
+      "protein": {
+        "kind": "energyRatio",
+        "minPct": 13,
+        "maxPct": 20
+      },
+      "fat": {
+        "kind": "energyRatio",
+        "minPct": 20,
+        "maxPct": 30
+      },
+      "carbohydrate": {
+        "kind": "energyRatio",
+        "minPct": 50,
+        "maxPct": 65
+      },
+      "fiber": {
+        "kind": "atLeast",
+        "value": 18,
+        "basis": "DG"
+      },
+      "calcium": {
+        "kind": "atLeast",
+        "value": 650,
+        "basis": "RDA"
+      },
+      "iron": {
+        "kind": "atLeast",
+        "value": 10.5,
+        "basis": "RDA"
+      },
+      "vitaminA": {
+        "kind": "atLeast",
+        "value": 650,
+        "basis": "RDA"
+      },
+      "vitaminB1": {
+        "kind": "atLeast",
+        "value": 1.2,
+        "basis": "RDA"
+      },
+      "vitaminC": {
+        "kind": "atLeast",
+        "value": 100,
+        "basis": "RDA"
+      },
+      "folate": {
+        "kind": "atLeast",
+        "value": 240,
+        "basis": "RDA"
+      },
+      "salt": {
+        "kind": "atMost",
+        "value": 6.5,
+        "basis": "DG"
+      }
+    },
+    "verified": false
+  },
+  {
+    "id": "m65-74-pal2",
+    "label": "男性 65〜74歳 身体活動レベル ふつう",
+    "ageMin": 65,
+    "ageMax": 74,
+    "sex": "male",
+    "activityLevel": 2,
+    "daily": {
+      "energy": {
+        "kind": "energy",
+        "value": 2350
+      },
+      "protein": {
+        "kind": "energyRatio",
+        "minPct": 15,
+        "maxPct": 20
+      },
+      "fat": {
+        "kind": "energyRatio",
+        "minPct": 20,
+        "maxPct": 30
+      },
+      "carbohydrate": {
+        "kind": "energyRatio",
+        "minPct": 50,
+        "maxPct": 65
+      },
+      "fiber": {
+        "kind": "atLeast",
+        "value": 20,
+        "basis": "DG"
+      },
+      "calcium": {
+        "kind": "atLeast",
+        "value": 750,
+        "basis": "RDA"
+      },
+      "iron": {
+        "kind": "atLeast",
+        "value": 7.0,
+        "basis": "RDA"
+      },
+      "vitaminA": {
+        "kind": "atLeast",
+        "value": 850,
+        "basis": "RDA"
+      },
+      "vitaminB1": {
+        "kind": "atLeast",
+        "value": 1.2,
+        "basis": "RDA"
+      },
+      "vitaminC": {
+        "kind": "atLeast",
+        "value": 100,
+        "basis": "RDA"
+      },
+      "folate": {
+        "kind": "atLeast",
+        "value": 240,
+        "basis": "RDA"
+      },
+      "salt": {
+        "kind": "atMost",
+        "value": 7.5,
+        "basis": "DG"
+      }
+    },
+    "verified": false
+  }
+]

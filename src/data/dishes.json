@@ -1,0 +1,168 @@
+[
+  {
+    "id": "rice",
+    "name": "ごはん",
+    "category": "staple",
+    "ingredients": [
+      {
+        "foodId": "rice-cooked",
+        "grams": 150
+      }
+    ],
+    "cookingMethod": "none",
+    "tags": ["rice"]
+  },
+  {
+    "id": "rice-large",
+    "name": "ごはん（大盛り）",
+    "category": "staple",
+    "ingredients": [
+      {
+        "foodId": "rice-cooked",
+        "grams": 250
+      }
+    ],
+    "cookingMethod": "none",
+    "tags": ["rice"]
+  },
+  {
+    "id": "toast",
+    "name": "トースト",
+    "category": "staple",
+    "ingredients": [
+      {
+        "foodId": "bread-white",
+        "grams": 60
+      }
+    ],
+    "cookingMethod": "grill",
+    "tags": ["bread"]
+  },
+  {
+    "id": "chicken-saute",
+    "name": "鶏むね肉のソテー",
+    "category": "main",
+    "ingredients": [
+      {
+        "foodId": "chicken-breast",
+        "grams": 100
+      },
+      {
+        "foodId": "vegetable-oil",
+        "grams": 4
+      },
+      {
+        "foodId": "soy-sauce",
+        "grams": 6
+      }
+    ],
+    "cookingMethod": "saute",
+    "tags": ["meat"]
+  },
+  {
+    "id": "grilled-salmon",
+    "name": "焼きざけ",
+    "category": "main",
+    "ingredients": [
+      {
+        "foodId": "salmon",
+        "grams": 80
+      },
+      {
+        "foodId": "soy-sauce",
+        "grams": 3
+      }
+    ],
+    "cookingMethod": "grill",
+    "tags": ["fish"]
+  },
+  {
+    "id": "tamagoyaki",
+    "name": "卵焼き",
+    "category": "main",
+    "ingredients": [
+      {
+        "foodId": "egg",
+        "grams": 60
+      },
+      {
+        "foodId": "vegetable-oil",
+        "grams": 3
+      },
+      {
+        "foodId": "soy-sauce",
+        "grams": 2
+      }
+    ],
+    "cookingMethod": "saute",
+    "tags": ["egg"]
+  },
+  {
+    "id": "spinach-ohitashi",
+    "name": "ほうれんそうのおひたし",
+    "category": "side",
+    "ingredients": [
+      {
+        "foodId": "spinach-boiled",
+        "grams": 70
+      },
+      {
+        "foodId": "soy-sauce",
+        "grams": 4
+      }
+    ],
+    "cookingMethod": "boil",
+    "tags": ["vegetable"]
+  },
+  {
+    "id": "cabbage-carrot-salad",
+    "name": "キャベツとにんじんのサラダ",
+    "category": "side",
+    "ingredients": [
+      {
+        "foodId": "cabbage",
+        "grams": 60
+      },
+      {
+        "foodId": "carrot",
+        "grams": 20
+      },
+      {
+        "foodId": "vegetable-oil",
+        "grams": 5
+      }
+    ],
+    "cookingMethod": "raw",
+    "tags": ["vegetable"]
+  },
+  {
+    "id": "tofu-miso-soup",
+    "name": "豆腐のみそ汁",
+    "category": "soup",
+    "ingredients": [
+      {
+        "foodId": "tofu-firm",
+        "grams": 30
+      },
+      {
+        "foodId": "miso",
+        "grams": 12
+      }
+    ],
+    "cookingMethod": "simmer",
+    "tags": ["soup"]
+  },
+  {
+    "id": "glass-of-milk",
+    "name": "牛乳",
+    "category": "extra",
+    "ingredients": [
+      {
+        "foodId": "milk",
+        "grams": 200
+      }
+    ],
+    "cookingMethod": "none",
+    "tags": ["dairy"]
+  }
+]

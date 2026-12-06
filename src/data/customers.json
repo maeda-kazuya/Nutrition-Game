@@ -1,0 +1,38 @@
+[
+  {
+    "id": "haruka",
+    "name": "はるか",
+    "age": 16,
+    "sex": "female",
+    "activityLevel": 2,
+    "driId": "f15-17-pal2",
+    "allergens": [],
+    "likes": ["fish"],
+    "dislikes": [],
+    "greeting": "バランスのいい定食をお願いします！"
+  },
+  {
+    "id": "souta",
+    "name": "そうた",
+    "age": 16,
+    "sex": "male",
+    "activityLevel": 3,
+    "driId": "m15-17-pal3",
+    "allergens": [],
+    "likes": ["meat", "rice"],
+    "dislikes": ["vegetable"],
+    "greeting": "部活帰りでおなかぺこぺこ！がっつり食べたい！"
+  },
+  {
+    "id": "takeshi",
+    "name": "たけし",
+    "age": 72,
+    "sex": "male",
+    "activityLevel": 2,
+    "driId": "m65-74-pal2",
+    "allergens": [],
+    "likes": ["fish"],
+    "dislikes": ["fried"],
+    "greeting": "お医者さんに塩分をひかえるよう言われてね。"
+  }
+]
